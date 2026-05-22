@@ -1,6 +1,6 @@
 ---
 name: venue-suggestions
-description: Suggest 6 real venues in a given city for a distributed team meetup of 10–30 people, in one of three categories — restaurant, coworking, or activity. Use whenever someone is planning an offsite, team retreat, or meetup and asks for venue ideas in a specific city: restaurants for the group, coworking spaces for focus days, or activities to do together. Returns a JSON array. Triggers for "where can we eat / work / what can we do in <city>" framings even when the user doesn't say "meetup".
+description: Suggest 6 real venues in a given city for a distributed team meetup of 10–30 people, in one of three categories — restaurant, coworking, or activity. Use whenever someone is planning an offsite, team retreat, or meetup and asks for venue ideas in a specific city — restaurants for the group, coworking spaces for focus days, or activities to do together. Returns a JSON array. Triggers for "where can we eat / work / what can we do in <city>" framings even when the user doesn't say "meetup".
 ---
 
 # Venue suggestions
