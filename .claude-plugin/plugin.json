@@ -1,0 +1,20 @@
+{
+  "name": "meetup-skills",
+  "version": "0.1.0",
+  "description": "Six Claude skills for planning distributed-team meetups: extract venues from recap posts, fill in venue details, suggest venues for a city, classify city-name tags, find photo source URLs, and recommend craft beer spots.",
+  "author": {
+    "name": "Paul Kevan",
+    "url": "https://github.com/pkevan"
+  },
+  "homepage": "https://github.com/pkevan/claude-meetup-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude",
+    "claude-skills",
+    "meetup",
+    "venues",
+    "travel",
+    "team-offsite",
+    "craft-beer"
+  ]
+}
